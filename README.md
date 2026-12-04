@@ -17,3 +17,7 @@ Contact details and clinician credentials are intentionally unpublished pending 
 ## Features
 
 Sticky header, sliding pill navigation, responsive mobile menu, treatment filters, accessible accordions, persistent visit checklist, reduced-motion support, sitemap and per-page metadata.
+
+## Design and routing
+
+Copper, oxblood red and warm skin tones with Poppins. Custom SVG R monogram. Full-bleed portrait hero. All pages use directory index routes with clean trailing-slash URLs. Legacy .html routes redirect while preserving query strings and fragments. All new projects should use clean URLs by default.
